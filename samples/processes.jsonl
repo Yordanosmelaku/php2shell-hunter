@@ -1,0 +1,2 @@
+{"parent": "php-fpm", "process": "/bin/sh", "command_line": "sh -c whoami", "user": "www-data"}
+{"parent": "systemd", "process": "/usr/sbin/php-fpm", "command_line": "php-fpm: master process", "user": "root"}
